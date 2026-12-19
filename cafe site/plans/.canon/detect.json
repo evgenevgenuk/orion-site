@@ -1,0 +1,30 @@
+[
+  {
+    "rule": "B-1",
+    "severity": "red",
+    "title": "Raw hex colour in styles",
+    "why": "A raw hex freezes a colour outside the palette. Use the semantic token.",
+    "file": "styles.css",
+    "line": 29,
+    "excerpt": "background-color: #ddd;"
+  },
+  {
+    "rule": "B-1",
+    "severity": "red",
+    "title": "Raw hex colour in styles",
+    "why": "A raw hex freezes a colour outside the palette. Use the semantic token.",
+    "file": "styles.css",
+    "line": 80,
+    "excerpt": "background-color: #ddd;"
+  },
+  {
+    "rule": "J-3a",
+    "severity": "orange",
+    "title": "Padding too tight inside a control or container",
+    "why": "Under 8px inside a control or container the content touches the edge. 12–16px is the working range.",
+    "file": "styles.css",
+    "line": 97,
+    "excerpt": "body { padding: 10px }",
+    "note": "body text under 16px from the viewport edge"
+  }
+]

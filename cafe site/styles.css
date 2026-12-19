@@ -1,0 +1,124 @@
+:root {
+  --color-link: blue;
+  --color-hover-bg: #ddd;
+  --color-focus: orange;
+  --color-line: black;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+nav {
+  display: flex;
+  gap: 20px;
+}
+
+nav a {
+  color: var(--color-link);
+  padding: 8px;
+}
+
+nav a:hover {
+  background-color: var(--color-hover-bg);
+}
+
+nav a:focus-visible {
+  outline: 3px solid var(--color-focus);
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.card {
+  padding: 10px 0;
+}
+
+figure {
+  margin: 0;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  border-bottom: 1px solid var(--color-line);
+  padding: 8px;
+  text-align: left;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  max-width: 400px;
+}
+
+input,
+select,
+textarea,
+button {
+  width: 100%;
+  padding: 8px;
+  font: inherit;
+}
+
+button:hover {
+  background-color: var(--color-hover-bg);
+}
+
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible,
+button:focus-visible {
+  outline: 3px solid var(--color-focus);
+}
+
+footer {
+  margin-top: 30px;
+  border-top: 1px solid var(--color-line);
+}
+
+@media (max-width: 600px) {
+  body {
+    padding: 16px;
+  }
+
+  h1 {
+    font-size: 24px;
+  }
+
+  nav {
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  nav a {
+    display: flex;
+    align-items: center;
+    min-height: 44px;
+  }
+
+  .cards {
+    grid-template-columns: 1fr;
+  }
+}
